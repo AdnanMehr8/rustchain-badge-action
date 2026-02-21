@@ -1,0 +1,28 @@
+name: 'RustChain Mining Status Badge'
+description: 'Displays a live RustChain mining status badge in your README'
+author: 'Adnan'
+inputs:
+  wallet:
+    description: 'Your RustChain wallet name (miner_id)'
+    required: true
+  node_id:
+    description: 'RustChain node IP or hostname'
+    required: false
+    default: '50.28.86.131'
+  file_path:
+    description: 'Path to the README file to update'
+    required: false
+    default: 'README.md'
+outputs:
+  badge_url:
+    description: 'The generated shields.io badge URL'
+  balance:
+    description: 'Current RTC balance'
+  status:
+    description: 'Mining status (Active/Inactive)'
+runs:
+  using: 'node20'
+  main: 'index.js'
+branding:
+  icon: 'cpu'
+  color: 'green'

@@ -1,0 +1,17 @@
+{
+  "name": "rustchain-badge-action",
+  "version": "1.0.0",
+  "description": "Live RustChain mining status badge for your GitHub profile",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["rustchain", "mining", "badge", "github-action"],
+  "author": "Adnan",
+  "license": "MIT",
+  "dependencies": {
+    "@actions/core": "^1.11.1",
+    "@actions/github": "^6.0.0",
+    "axios": "^1.7.9"
+  }
+}
